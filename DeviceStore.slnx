@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DeviceStore.API/DeviceStore.API.csproj" />
+  <Project Path="DeviceStore.Application/DeviceStore.Application.csproj" Id="ccbd607f-50bf-4913-8a01-2f0e895f9b09" />
+  <Project Path="DeviceStore.Core/DeviceStore.Core.csproj" Id="bc2886f8-d456-44c7-9fc5-668283c489e9" />
+  <Project Path="DeviceStore.DataAccess/DeviceStore.DataAccess.csproj" Id="86ee796f-cc18-428b-b2e3-847b2400a996" />
+</Solution>
